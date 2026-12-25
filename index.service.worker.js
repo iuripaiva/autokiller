@@ -1,6 +1,6 @@
 // AutoKiller: network-first release assets, cache fallback for offline play.
 const CACHE_PREFIX = 'Autokiller-sw-cache-';
-const CACHE_NAME = CACHE_PREFIX + 'f7b15ac55517';
+const CACHE_NAME = CACHE_PREFIX + 'c24b585a09b5';
 const scope = new URL(self.registration.scope);
 const local = request => new URL(request.url).origin === scope.origin && new URL(request.url).pathname.startsWith(scope.pathname);
 self.addEventListener('install', event => event.waitUntil(self.skipWaiting()));
