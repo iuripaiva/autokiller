@@ -1,6 +1,6 @@
 // AutoKiller: network-first release assets, cache fallback for offline play.
 const CACHE_PREFIX = 'Autokiller-sw-cache-';
-const CACHE_NAME = CACHE_PREFIX + '3d4c87be1046';
+const CACHE_NAME = CACHE_PREFIX + 'd4980060555d';
 const scope = new URL(self.registration.scope);
 const local = request => new URL(request.url).origin === scope.origin && new URL(request.url).pathname.startsWith(scope.pathname);
 const ICON_CACHE = ["index.manifest.json?v=910b7b27918d","index.apple-touch-icon.png?v=a2a24eace12b","index.icon.png?v=skull1","index.offline.html","index.144x144.png?v=72ae3426d278","index.180x180.png?v=a2a24eace12b","index.192x192.png?v=3d8c1d4e24b0","index.512x512.png?v=199864e26295","index.maskable.192.png?v=5864a1f3bc90","index.maskable.512.png?v=f95d08859488"];
