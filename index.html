@@ -113,8 +113,8 @@
 		}
 	</style>
 <link id='-gd-engine-icon' rel='icon' type='image/png' href='index.icon.png?v=skull1' /><script>(function(){const link=document.getElementById("-gd-engine-icon");const wanted="index.icon.png?v=skull1";new MutationObserver(function(){if(link.getAttribute("href")!==wanted)link.setAttribute("href",wanted);}).observe(link,{attributes:true,attributeFilter:["href"]});})();</script>
-<link rel='apple-touch-icon' href='index.apple-touch-icon.png'/>
-<link rel='manifest' href='index.manifest.json'>
+<link rel='apple-touch-icon' href='index.apple-touch-icon.png?v=a2a24eace12b'/>
+<link rel='manifest' href='index.manifest.json?v=910b7b27918d'>
 
 <style id="MOBILE_V6_CSS">html,body {width:100%;height:100%;margin:0;padding:0;overflow:hidden;overscroll-behavior:none;background:#000;} #canvas {touch-action:none;display:block;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;} @media(pointer:coarse){#canvas {max-width:100vw;max-height:100dvh;}}</style>
 <!-- DESKTOP_WORLD_BACKDROP: decorative only; original canvas dimensions and input coordinates stay unchanged. -->
@@ -122,21 +122,21 @@
 body[data-ak-desktop="1"][data-ak-world="0"]::before,body[data-ak-desktop="1"][data-ak-world="1"]::before,body[data-ak-desktop="1"][data-ak-world="2"]::before,body[data-ak-desktop="1"][data-ak-world="3"]::before,body[data-ak-desktop="1"][data-ak-world="4"]::before {
 	content:"";
 	position:fixed;
-	inset:-5px;
+	inset:0;
 	pointer-events:none;
 	background-color:#000;
 	background-position:center center;
 	background-repeat:no-repeat;
-	background-size:cover;
+	background-size:contain;
 	image-rendering:pixelated;
 	filter:blur(1.5px);
 	z-index:0;
 }
-body[data-ak-desktop="1"][data-ak-world="0"]::before {background-image:url("terra-backdrop.png?v=58d675c5b5d0");}
-body[data-ak-desktop="1"][data-ak-world="1"]::before {background-image:url("nadir-backdrop.png?v=cf005c97fc44");}
-body[data-ak-desktop="1"][data-ak-world="2"]::before {background-image:url("colmeia-backdrop.png?v=6a1560637d82");}
-body[data-ak-desktop="1"][data-ak-world="3"]::before {background-image:url("lumen-backdrop.png?v=d39ca51f7944");}
-body[data-ak-desktop="1"][data-ak-world="4"]::before {background-image:url("genese-backdrop.png?v=b1b30a3d4802");}
+body[data-ak-desktop="1"][data-ak-world="0"]::before {background-image:url("terra-backdrop.png?v=05a9d786e7c3");}
+body[data-ak-desktop="1"][data-ak-world="1"]::before {background-image:url("nadir-backdrop.png?v=91648624796a");}
+body[data-ak-desktop="1"][data-ak-world="2"]::before {background-image:url("colmeia-backdrop.png?v=09add36413fe");}
+body[data-ak-desktop="1"][data-ak-world="3"]::before {background-image:url("lumen-backdrop.png?v=8a84fed2ecc1");}
+body[data-ak-desktop="1"][data-ak-world="4"]::before {background-image:url("genese-backdrop.png?v=f1c09bdd1511");}
 body[data-ak-desktop="1"][data-ak-world="0"] #canvas,body[data-ak-desktop="1"][data-ak-world="1"] #canvas,body[data-ak-desktop="1"][data-ak-world="2"] #canvas,body[data-ak-desktop="1"][data-ak-world="3"] #canvas,body[data-ak-desktop="1"][data-ak-world="4"] #canvas {
 	clip-path:inset(max(0px,calc(50vh - 75vw)) max(0px,calc(50vw - 33.3333333333vh)));
 	z-index:1;
@@ -155,6 +155,14 @@ body[data-ak-desktop="1"][data-ak-world="0"] #canvas,body[data-ak-desktop="1"][d
 	addEventListener("DOMContentLoaded",updateDesktopBackdrop);
 	addEventListener("resize",updateDesktopBackdrop,{passive:true});
 })();
+</script>
+<script>
+/* Keep installed Android/iOS app identity and refresh the network-first worker. */
+if ('serviceWorker' in navigator && window.isSecureContext) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('index.service.worker.js', {scope:'./', updateViaCache:'none'}).catch(function () {});
+  });
+}
 </script>
 </head>
 <body>
@@ -177,10 +185,10 @@ body[data-ak-desktop="1"][data-ak-world="0"] #canvas,body[data-ak-desktop="1"][d
 		<div id='status-notice' class='godot' style='display: none;'></div>
 	</div>
 
-	<script type='text/javascript' src='index.js?v=4d8f4d8ef460'></script>
+	<script type='text/javascript' src='index.js?v=93c5de093b57'></script>
 	<script type='text/javascript'>//<![CDATA[
 
-		const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"executable":"index","mainPack":"index.pck?v=4d8f4d8ef460","experimentalVK":true,"fileSizes":{"index.pck?v=4d8f4d8ef460":3720080,"index.wasm":25658069},"focusCanvas":true,"gdnativeLibs":[],"serviceWorker":""};
+		const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"executable":"index","mainPack":"index.pck?v=93c5de093b57","experimentalVK":true,"fileSizes":{"index.pck?v=93c5de093b57":3731136,"index.wasm":25658069},"focusCanvas":true,"gdnativeLibs":[],"serviceWorker":""};
 		var engine = new Engine(GODOT_CONFIG);
 
 		(function() {
