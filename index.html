@@ -129,7 +129,7 @@ body[data-ak-desktop="1"][data-ak-world="0"]::before,body[data-ak-desktop="1"][d
 	background-repeat:no-repeat;
 	background-size:contain;
 	image-rendering:pixelated;
-	filter:blur(1.5px);
+	filter:blur(0.5px);
 	z-index:0;
 }
 body[data-ak-desktop="1"][data-ak-world="0"]::before {background-image:url("terra-backdrop.png?v=05a9d786e7c3");}
@@ -140,6 +140,16 @@ body[data-ak-desktop="1"][data-ak-world="4"]::before {background-image:url("gene
 body[data-ak-desktop="1"][data-ak-world="0"] #canvas,body[data-ak-desktop="1"][data-ak-world="1"] #canvas,body[data-ak-desktop="1"][data-ak-world="2"] #canvas,body[data-ak-desktop="1"][data-ak-world="3"] #canvas,body[data-ak-desktop="1"][data-ak-world="4"] #canvas {
 	clip-path:inset(max(0px,calc(50vh - 75vw)) max(0px,calc(50vw - 33.3333333333vh)));
 	z-index:1;
+}
+/* Use the closest approved aspect ratio; never stretch or crop either art.
+   Normal 16:9/fullscreen uses the original composition. Wide browser windows
+   use exact, hand-extended side panoramas. Extreme ratios may letterbox. */
+@media (min-aspect-ratio:48/25) {
+	body[data-ak-desktop="1"][data-ak-world="0"]::before {background-image:url("terra-wide.png?v=c20526128df2");}
+	body[data-ak-desktop="1"][data-ak-world="1"]::before {background-image:url("nadir-wide.png?v=da0a9fe9b8de");}
+	body[data-ak-desktop="1"][data-ak-world="2"]::before {background-image:url("colmeia-wide.png?v=dd8434977d58");}
+	body[data-ak-desktop="1"][data-ak-world="3"]::before {background-image:url("lumen-wide.png?v=7e8d24b0210d");}
+	body[data-ak-desktop="1"][data-ak-world="4"]::before {background-image:url("genese-wide.png?v=138da5174b49");}
 }
 #status {z-index:2;}
 </style>
